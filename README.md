@@ -3,7 +3,8 @@
 
 
 ## 🌐 Socials:
-Insta   :   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anoopmishra0011) 
+Instagram  :   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anoopmishra0011) 
+
 Email   :   [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anoopmishraxyz@gmail.com) 
 
 # 💻 Tech Stack:
